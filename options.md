@@ -1,0 +1,15 @@
+- [ ] Cyber Security
+- [ ] Web Developement
+	- [ ] Front End
+	- [ ] Backend
+---
+- [ ] AI
+	- [ ] Build AI models
+	- [ ] Work with AI
+--- 
+- [ ] Mobile App developement
+- [ ] Desktop App developement
+- [ ] Game Dev
+- [ ] Mathematical side of computers / low level understanding of computers
+- [ ] Developer tools
+- [ ] Embedded
